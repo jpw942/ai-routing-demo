@@ -67,6 +67,8 @@ python q_routing_sim.py   # runs the experiments, writes plots + CSV to results/
 python live_demo.py       # live demo; type "demo" for a scripted ~1 min run, or "help"
 ```
 
+**Quickest way to see it:** run `python live_demo.py` and type `demo`. It runs the whole comparison automatically in about a minute.
+
 ### Live demo commands
 
 | Command | What it does |
