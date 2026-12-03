@@ -29,4 +29,4 @@ python q_routing_sim.py   # runs the experiments, writes plots + CSV to results/
 python live_demo.py       # live version on real UDP sockets (standard library only); type "help"
 ```
 
-`live_demo.py` runs each router as a thread with its own UDP port (5001–5006), so you can watch every hop in Wireshark on the loopback interface. See [DEMO_GUIDE.md](DEMO_GUIDE.md) for a walkthrough.
+`live_demo.py` runs each router as a thread with its own UDP port (5001–5006), so you can watch every hop in Wireshark on the loopback interface.
